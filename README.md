@@ -23,12 +23,12 @@ This practice dataset is compiled from Taiwan's public government statistics (Mi
 ## Results
 
 ### Figure 1. Elderly Population Ratio by County in Taiwan (2023)
-![Bar chart](images/figure1.png)
+![Bar chart](figure1.png)
 
 The average proportion of the elderly population across Taiwan's 22 counties is **18.3%**. **Chiayi County (22.2%)** and **Taipei City (21.7%)** rank as the top two most aged regions. Overall, 6 counties have entered a super-aged state with an elderly ratio exceeding 20%, whereas **Hsinchu County (13.9%)** and **Hsinchu City (14.2%)** remain the youngest regions.
 
 ### Figure 2. Dementia Care Burden vs. Population Aging in Taiwan
-![Scatter plot](images/figure2.png)
+![Scatter plot](figure2.png)
 
 The scatter plot shows a clear positive trend between the elderly population ratio and the number of reported dementia cases across counties, indicating that regions with higher aging levels face greater demand for dementia care resources.
 
