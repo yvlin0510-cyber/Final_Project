@@ -67,4 +67,4 @@ The submitted notebook is available here:
 ## Project Demonstration Video
 The submitted repository contains an MP4 laptop screen recording demonstrating the project. In the video, I walk through the GitHub README, run the code in Jupyter Notebook, explain the two figures, and explain 3 key code blocks.
 
-[File](project_demo.mp4)
+Filename: project_demo.mp4
