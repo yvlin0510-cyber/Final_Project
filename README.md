@@ -1,5 +1,3 @@
-# Final_Project
-
 # Population Aging and Dementia Care Burden in Taiwan
 ### 台灣各縣市人口高齡化與失智症照護負擔
 
