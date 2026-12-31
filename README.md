@@ -59,19 +59,14 @@ I consulted GenAI to resolve cross-platform Chinese font display issues by conve
 I learned how to construct a pandas DataFrame, calculate summary statistics, create custom figures with Matplotlib, organize a GitHub repository structure, and explain Python data analysis in my own words.
 
 ## Notebook
-[Open the Jupyter notebook](notebook/project.ipynb)
+[Open the Jupyter notebook](notebook/0153B030.ipynb)
 
 ## My Colab Notebook
 The submitted notebook is available here:
 
 [Open My Google Colab Notebook](https://colab.research.google.com/drive/1lI4ksL_4nuX9dBpBIbwrbUQ62VJQ8rNK)
 
-> Make sure the Google Drive sharing setting is **Anyone with the link → Viewer** so the notebook can be opened by your instructor.
-
 ## Project Demonstration Video
 The submitted repository contains an MP4 laptop screen recording demonstrating the project. In the video, I walk through the GitHub README, run the code in Jupyter Notebook, explain the two figures, and explain 3 key code blocks.
 
 Filename: `video/project_demo.mp4`
-```
-
-🎙️ 如果你需要錄製 1~2 分鐘的 **`project_demo.mp4` 螢幕錄影展示影片**，我可以為你擬一份順暢的口頭報告草稿，方便你照著唸或參考口述！
