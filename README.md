@@ -57,7 +57,7 @@ I consulted GenAI to resolve cross-platform Chinese font display issues by conve
 I learned how to construct a pandas DataFrame, calculate summary statistics, create custom figures with Matplotlib, organize a GitHub repository structure, and explain Python data analysis in my own words.
 
 ## Notebook
-[Open the Jupyter notebook](notebook/0153B030.ipynb)
+[Open the Jupyter notebook](0153B030.ipynb)
 
 ## My Colab Notebook
 The submitted notebook is available here:
